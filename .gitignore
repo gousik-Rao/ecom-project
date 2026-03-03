@@ -1,0 +1,78 @@
+# ========================================
+# 1. OS & Environment Files
+# ========================================
+# Mac/Windows/Linux junk files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+$RECYCLE.BIN/
+.Trash-*
+
+# ========================================
+# 2. IDE & Editor Files
+# ========================================
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+
+# VS Code
+.vscode/
+
+# Eclipse
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# ========================================
+# 3. Java & Spring Boot (Maven/Gradle)
+# ========================================
+# Compiled class files
+*.class
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Gradle
+.gradle/
+build/
+
+# Spring Boot specific
+HELP.md
+
+# ========================================
+# 4. Python & AI/Data Science
+# ========================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments (Crucial!)
+venv/
+.venv/
+env/
+.env/
+
+# Data Science / Jupyter
+.ipynb_checkpoints/
+
+# ========================================
+# 5. Secrets & Logs (CRITICAL!)
+# ========================================
+# Never upload environment variables or passwords!
+.env
+*.log
